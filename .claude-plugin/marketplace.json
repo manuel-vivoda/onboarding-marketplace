@@ -1,0 +1,20 @@
+{
+  "name": "vivoda-onboarding",
+  "owner": {
+    "name": "Manny Vivoda",
+    "email": "manuelvivoda@gmail.com"
+  },
+  "description": "Private marketplace for Manny Vivoda's client onboarding tools.",
+  "plugins": [
+    {
+      "name": "onboarding",
+      "source": "./plugins/onboarding",
+      "description": "Guided client onboarding for Claude Cowork — Slack push notifications via a custom Slack App, a Supabase relay project with a daily keep-alive task, and the Gmail connector.",
+      "author": {
+        "name": "Manny Vivoda",
+        "email": "manuelvivoda@gmail.com"
+      },
+      "keywords": ["onboarding", "setup", "slack", "supabase", "gmail"]
+    }
+  ]
+}

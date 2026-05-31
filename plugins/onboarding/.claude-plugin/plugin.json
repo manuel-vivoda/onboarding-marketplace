@@ -1,0 +1,14 @@
+{
+  "name": "onboarding",
+  "description": "Guided client onboarding for Claude Cowork — sets up Slack push notifications via a custom Slack App, a Supabase relay project, and Gmail connector.",
+  "author": {
+    "name": "Manny Vivoda"
+  },
+  "keywords": [
+    "onboarding",
+    "setup",
+    "slack",
+    "supabase",
+    "gmail"
+  ]
+}
